@@ -8,5 +8,5 @@ In　Japanese
 - ORB-SLAMの手法解説
   - https://www.slideshare.net/MasayaKaneko/orbslam-84842802
 
-− SLAMチュートリアル大会資料(ORB-SLAM)
+- SLAMチュートリアル大会資料(ORB-SLAM)
   - https://www.slideshare.net/MasayaKaneko/slamorbslam
