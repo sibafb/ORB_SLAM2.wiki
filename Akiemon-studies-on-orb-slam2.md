@@ -1,6 +1,5 @@
-In　Japanese
 
-# ORB_SLAM2　コードリーディング
+# ORB_SLAM2　コードリーディング参考資料
 
 - 20180527 ORB SLAM Code Reading
   - https://www.slideshare.net/takmin/20180527-orb-slam-code-reading
