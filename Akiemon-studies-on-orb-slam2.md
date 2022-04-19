@@ -16,6 +16,8 @@
 - [4-6 画像処理](http://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-6_literacy_level_note.pdf)
 
 - [OpenCV: 特徴点抽出とマッチング](https://ohke.hateblo.jp/entry/2019/08/03/235500)
+  - Harris
+  - Shi-Tomasi
   - SHIFT
   - KAZE
   - AKAZE
