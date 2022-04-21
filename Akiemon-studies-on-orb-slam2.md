@@ -16,18 +16,19 @@
 - [4-6 画像処理](http://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-6_literacy_level_note.pdf)
 
 - [OpenCV: 特徴点抽出とマッチング](https://ohke.hateblo.jp/entry/2019/08/03/235500)
-  - Harris
-  - Shi-Tomasi
-  - SHIFT
-  - KAZE
-  - AKAZE
-  - ORB
+
 
 - [OpenCV公式チュートリアル](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/index.html)
 
   - [目次](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_tutorials.html)
   - [特徴点のマッチング](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_feature2d/py_matcher/py_matcher.html)
   - [特徴量検出と特徴量記述](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html#py-table-of-content-feature2d)
+  - Harris
+  - Shi-Tomasi
+  - SHIFT
+  - KAZE
+  - AKAZE
+  - ORB
   - [SIFT (Scale-Invariant Feature Transform)の導入](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_feature2d/py_sift_intro/py_sift_intro.html)
 # Tracking層の読み込み
 
