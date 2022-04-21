@@ -31,6 +31,12 @@
     - ORB
   - [SIFT (Scale-Invariant Feature Transform)の導入](http://labs.eecs.tottori-u.ac.jp/sd/Member/oyamada/OpenCV/html/py_tutorials/py_feature2d/py_sift_intro/py_sift_intro.html)
   - [局所勾配特徴抽出技術](https://www.jstage.jst.go.jp/article/jjspe/77/12/77_1109/_pdf)
+
+# 依存ライブラリ(？)
+  - opencv2
+  - mutex
+  - ()
+
 # アーキテクチャ
 
 ```mermaid
@@ -38,10 +44,15 @@ flowchart LR
     id1(Frame) -- cv::Mat --> id2(Extract ORB) -->  id3(Initial Pose Estimation from last frame or Relocalisation) --> id4(Track Local Map) --> id5(New KeyFrame Decision)
 ```
 
-
 # Tracking層の読み込み
 
 Frame --> Extract ORB --> Initial Pose Estimation from last frame or Relocalisation --> Track Local Map
+
+- Files
+  - Frame.h
+    - Frame.cc
+  - Tracking.h
+　  - Tracking.cc
 
 - Frame
 - Extract ORB
