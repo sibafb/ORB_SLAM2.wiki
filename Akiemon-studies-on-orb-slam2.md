@@ -41,6 +41,13 @@ flowchart LR
 
 # Tracking層の読み込み
 
+Frame --> Extract ORB --> Initial Pose Estimation from last frame or Relocalisation --> Track Local Map
+
+- Frame
+- Extract ORB
+- Initial Pose Estimation from last frame or Relocalisation
+- Track Local Map
+
 # Local Mapping 層の読み込み
 
 # Loop Closing 層の読み込み
