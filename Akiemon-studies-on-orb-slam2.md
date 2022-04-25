@@ -53,8 +53,20 @@ Frame --> Extract ORB --> Initial Pose Estimation from last frame or Relocalisat
     - Frame.cc
   - Tracking.h
     - Tracking.cc
+  -type
+    - ORBextractor.h
+      - ORBextractor.cc
+    - ORBVocabulary
+      
 
 - Frame
+  - Frame() 
+    - ステレオカメラ、RGB-Dカメラ、Monocularカメラ、に対応するフレームのコンストラクタがある
+    - 入力画像に対して、ExtractORBを行い、cv::KeyPoint型のmvKeysがあれば、UndistortKeyPointsする、なければ終了、　その後、ComputeStereoMatchesし、する。
+  - ExtractORB
+    - 
+  - 
+  
 - Extract ORB
 - Initial Pose Estimation from last frame or Relocalisation
 - Track Local Map
