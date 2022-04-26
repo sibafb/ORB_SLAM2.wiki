@@ -39,10 +39,7 @@
 
 # アーキテクチャ
 
-```mermaid
-flowchart LR
-    id1(Frame) -- cv::Mat --> id2(Extract ORB) -->  id3(Initial Pose Estimation from last frame or Relocalisation) --> id4(Track Local Map) --> id5(New KeyFrame Decision)
-```
+GithubWikiでうまくUMLが書けないので、あとにする。
 
 # Tracking層の読み込み
 
@@ -62,10 +59,18 @@ Frame --> Extract ORB --> Initial Pose Estimation from last frame or Relocalisat
 - Frame
   - Frame() 
     - ステレオカメラ、RGB-Dカメラ、Monocularカメラ、に対応するフレームのコンストラクタがある
-    - 入力画像に対して、ExtractORBを行い、cv::KeyPoint型のmvKeysがあれば、UndistortKeyPointsする、なければ終了、　その後、ComputeStereoMatchesし、する。
-  - ExtractORB
+    - 入力画像に対して、ExtractORBを行い、cv::KeyPoint型のmvKeysがあれば、UndistortKeyPointsする、なければ終了、　その後、ComputeStereoMatchesし、もし初回起動であれば、ComputeImageBoundsし、最後に、AssignFeaturesToGridする。
+  - void ExtractORB(int flag, const cv::Mat &im)
     - 
-  - 
+  - void ComputeBoW()
+  - void SetPose(cv::Mat Tcw)
+  - void UpdatePoseMatrices()
+  - bool isInFrustum(MapPoint* pMP, float viewingCosLimit)
+  - bool PosInGrid(const cv::KeyPoint &kp, int &posX, int &posY)
+  - vector<size_t> GetFeaturesInArea(const float &x, const float  &y, const float  &r, const int minLevel=-1, const int maxLevel=-1) const
+  - void ComputeStereoMatches()
+  - void ComputeStereoFromRGBD(const cv::Mat &imDepth)
+  - cv::Mat UnprojectStereo(const int &i)
   
 - Extract ORB
 - Initial Pose Estimation from last frame or Relocalisation
