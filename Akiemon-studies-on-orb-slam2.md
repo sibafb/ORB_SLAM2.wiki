@@ -59,7 +59,7 @@ Frame --> Extract ORB --> Initial Pose Estimation from last frame or Relocalisat
 - Frame
   - Frame() 
     - ステレオカメラ、RGB-Dカメラ、Monocularカメラ、に対応するフレームのコンストラクタがある
-    - 入力画像に対して、ExtractORBを行い、cv::KeyPoint型のmvKeysがあれば、UndistortKeyPointsする、なければ終了、　その後、ComputeStereoMatchesし、もし初回起動であれば、ComputeImageBoundsし、最後に、AssignFeaturesToGridする。
+    - コンストラクタでは、入力画像に対して、ExtractORBを行い、cv::KeyPoint型のmvKeysがあれば、UndistortKeyPointsする、なければ終了、　その後、ComputeStereoMatchesし、もし初回起動であれば、ComputeImageBoundsし、最後に、AssignFeaturesToGridする。
   - void ExtractORB(int flag, const cv::Mat &im)
     - 
   - void ComputeBoW()
