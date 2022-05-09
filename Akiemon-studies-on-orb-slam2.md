@@ -1,3 +1,9 @@
+# 動作の実行
+
+大体この通り、あとはissueに貼ってある問題を解決すると動く。
+https://qiita.com/okubo999/items/6c8b001e79376f594ea3
+
+
 
 # ORB_SLAM2　コードリーディング参考資料
 
